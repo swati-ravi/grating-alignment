@@ -1,0 +1,32 @@
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\bin\Debug\net11.0\HeaderTest.exe
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\bin\Debug\net11.0\HeaderTest.deps.json
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\bin\Debug\net11.0\HeaderTest.runtimeconfig.json
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\bin\Debug\net11.0\HeaderTest.runtimeconfig.dev.json
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\bin\Debug\net11.0\HeaderTest.dll
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\bin\Debug\net11.0\HeaderTest.pdb
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\obj\Debug\net11.0\HeaderTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\obj\Debug\net11.0\HeaderTest.AssemblyInfoInputs.cache
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\obj\Debug\net11.0\HeaderTest.AssemblyInfo.cs
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\obj\Debug\net11.0\HeaderTest.csproj.CoreCompileInputs.cache
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\obj\Debug\net11.0\HeaderTest.dll
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\obj\Debug\net11.0\refint\HeaderTest.dll
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\obj\Debug\net11.0\HeaderTest.pdb
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\obj\Debug\net11.0\HeaderTest.genruntimeconfig.cache
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\obj\Debug\net11.0\ref\HeaderTest.dll
+C:\Users\zayna\Downloads\Grating Alignment Code\HeaderTest\obj\Debug\net11.0\HeaderTest.csproj.Up2Date
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\bin\Debug\net11.0\HeaderTest.exe
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\bin\Debug\net11.0\HeaderTest.deps.json
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\bin\Debug\net11.0\HeaderTest.runtimeconfig.json
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\bin\Debug\net11.0\HeaderTest.runtimeconfig.dev.json
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\bin\Debug\net11.0\HeaderTest.dll
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\bin\Debug\net11.0\HeaderTest.pdb
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\obj\Debug\net11.0\HeaderTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\obj\Debug\net11.0\HeaderTest.AssemblyInfoInputs.cache
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\obj\Debug\net11.0\HeaderTest.AssemblyInfo.cs
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\obj\Debug\net11.0\HeaderTest.csproj.CoreCompileInputs.cache
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\obj\Debug\net11.0\HeaderTest.dll
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\obj\Debug\net11.0\refint\HeaderTest.dll
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\obj\Debug\net11.0\HeaderTest.pdb
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\obj\Debug\net11.0\HeaderTest.genruntimeconfig.cache
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\obj\Debug\net11.0\ref\HeaderTest.dll
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\HeaderTest\obj\Debug\net11.0\HeaderTest.csproj.Up2Date

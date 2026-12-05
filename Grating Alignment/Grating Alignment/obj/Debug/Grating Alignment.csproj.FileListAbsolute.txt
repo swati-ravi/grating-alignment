@@ -1,0 +1,10 @@
+C:\Users\sarah\OneDrive\Desktop\Grating Alignment\Grating Alignment\bin\Debug\Grating Alignment.exe.config
+C:\Users\sarah\OneDrive\Desktop\Grating Alignment\Grating Alignment\bin\Debug\Grating Alignment.exe
+C:\Users\sarah\OneDrive\Desktop\Grating Alignment\Grating Alignment\bin\Debug\Grating Alignment.pdb
+C:\Users\sarah\OneDrive\Desktop\Grating Alignment\Grating Alignment\bin\Debug\MccDaq.dll
+C:\Users\sarah\OneDrive\Desktop\Grating Alignment\Grating Alignment\bin\Debug\MccDaq.xml
+C:\Users\sarah\OneDrive\Desktop\Grating Alignment\Grating Alignment\obj\Debug\Grating Alignment.csproj.AssemblyReference.cache
+C:\Users\sarah\OneDrive\Desktop\Grating Alignment\Grating Alignment\obj\Debug\Grating Alignment.csproj.CoreCompileInputs.cache
+C:\Users\sarah\OneDrive\Desktop\Grating Alignment\Grating Alignment\obj\Debug\Grating .5D913897.Up2Date
+C:\Users\sarah\OneDrive\Desktop\Grating Alignment\Grating Alignment\obj\Debug\Grating Alignment.exe
+C:\Users\sarah\OneDrive\Desktop\Grating Alignment\Grating Alignment\obj\Debug\Grating Alignment.pdb

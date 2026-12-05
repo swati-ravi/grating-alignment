@@ -1,0 +1,7 @@
+Derived angles from PSD stream (arcmin). Baseline = first valid sample.
+Index dYaw_arcmin dPitch_arcmin dRoll_arcmin RunID
+0 0.0 0.0 0.0 20261127182734
+1 0.0 0.0 0.0 20261127182734
+2 0.0 0.0 0.0 20261127182734
+3 0.0 0.0 0.0 20261127182734
+4 0.0 0.0 0.0 20261127182734

@@ -1,0 +1,16 @@
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\bin\Debug\net11.0\TimestampTest.exe
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\bin\Debug\net11.0\TimestampTest.deps.json
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\bin\Debug\net11.0\TimestampTest.runtimeconfig.json
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\bin\Debug\net11.0\TimestampTest.runtimeconfig.dev.json
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\bin\Debug\net11.0\TimestampTest.dll
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\bin\Debug\net11.0\TimestampTest.pdb
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\TimestampTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\TimestampTest.AssemblyInfoInputs.cache
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\TimestampTest.AssemblyInfo.cs
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\TimestampTest.csproj.CoreCompileInputs.cache
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\TimestampTest.dll
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\refint\TimestampTest.dll
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\TimestampTest.pdb
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\TimestampTest.genruntimeconfig.cache
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\ref\TimestampTest.dll
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\Timestam.DA8A5FF8.Up2Date
