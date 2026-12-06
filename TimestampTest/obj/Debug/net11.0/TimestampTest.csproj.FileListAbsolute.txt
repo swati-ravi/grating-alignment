@@ -14,3 +14,4 @@ C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug
 C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\TimestampTest.genruntimeconfig.cache
 C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\ref\TimestampTest.dll
 C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\Timestam.DA8A5FF8.Up2Date
+C:\Users\zayna\Downloads\Grating Alignment Code - EDITED\TimestampTest\obj\Debug\net11.0\TimestampTest.sourcelink.json

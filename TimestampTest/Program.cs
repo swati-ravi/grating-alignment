@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Globalization;
 using System.IO;
 
 class Program
@@ -6,9 +7,10 @@ class Program
     private const bool Append = true;                 // false = overwrite, true = append
     private const string OutDir = ".";
 
-    // Order matters: DateStamp must come before the names that use it.
-    private static readonly string DateStamp = DateTime.Now.ToString("yyyy-MM-dd");
-    private static readonly long RunId = long.Parse(DateTime.Now.ToString("yyyyMMddHHmmss"));
+    // Order matters: RunStart first, then DateStamp and RunId, then everything that uses them.
+    private static readonly DateTime RunStart = DateTime.Now;
+    private static readonly string DateStamp = RunStart.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+    private static readonly string RunId = RunStart.ToString("yyyy-MM-dd-HH:mm:ss", CultureInfo.InvariantCulture);
 
     private static readonly string OutFile = $"psd_{DateStamp}.txt";
     private static readonly string PsdFileName = $"psd_scan_{DateStamp}.txt";
@@ -63,7 +65,7 @@ class Program
 
         if (writeHeaders)
         {
-            w.WriteLine("PSD scan log for MATLAB importdata(...,' ',2)  (Col1=Index; Col2-10 match legacy script)");
+            w.WriteLine("PSD scan log for MATLAB readtable (Col1=Index; Col2-10 match legacy script; Col11=RunID)");
             w.WriteLine("Index PSDR_X PSDR_Y PSDR_SUM PSDD_X PSDD_Y PSDD_SUM PSDN_X PSDN_Y PSDN_SUM RunID");
         }
 
@@ -89,7 +91,7 @@ class Program
         {
             if (writePsdHeader)
             {
-                wPsd.WriteLine("PSD scan log for MATLAB importdata(...,' ',2)");
+                wPsd.WriteLine("PSD scan log for MATLAB readtable");
                 wPsd.WriteLine("Index PSDR_X PSDR_Y PSDR_SUM PSDD_X PSDD_Y PSDD_SUM PSDN_X PSDN_Y PSDN_SUM RunID");
             }
             if (writeAngHeader)

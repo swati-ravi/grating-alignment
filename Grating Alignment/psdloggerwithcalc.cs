@@ -13,8 +13,10 @@ public class PsdLogger
     private const string OutDir = @"C:\Users\Public\Documents\MCC_PSD_Logs";
     private const bool Append = true;
 
-    private static readonly string DateStamp = DateTime.Now.ToString("yyyy-MM-dd");
-    private static readonly long RunId = long.Parse(DateTime.Now.ToString("yyyyMMddHHmmss"));
+    private static readonly DateTime RunStart = DateTime.Now;
+
+    private static readonly string DateStamp = RunStart.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+    private static readonly string RunId = RunStart.ToString("yyyy-MM-dd-HH:mm:ss", CultureInfo.InvariantCulture);
 
     private static readonly string PsdFileName = $"psd_scan_{DateStamp}.txt";
     private static readonly string AngFileName = $"psd_angles_{DateStamp}.txt";

@@ -10,8 +10,10 @@ public class PsdLogger
     private const int BoardNum = 0;                  // must match InstaCal board number
     private const int SamplePeriodMs = 100;          // 100 ms -> 10 Hz logging
     // Edited the output such taht it is unique for each run, to avoid overwriting previous logs.  The date/time stamp is added to the filename.
-    private static readonly string DateStamp=DateTime.Now.ToString("yyyy-MM-dd");  // for unique file names
-    private static readonly long RunId = long.Parse(DateTime.Now.ToString("yyyyMMddHHmmss"));
+    private static readonly DateTime RunStart = DateTime.Now;
+
+    private static readonly string DateStamp = RunStart.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+    private static readonly string RunId = RunStart.ToString("yyyy-MM-dd-HH:mm:ss", CultureInfo.InvariantCulture);
     private static readonly string OutFile = $"psd_{DateStamp}.txt";   // set this to your MATLAB filename if desired
     private const bool Append = true;               // false = overwrite, true = append
 
