@@ -5,7 +5,7 @@ Authors: Swati Ravi, Zaynab Abdul-Kareem
 
 ---
 # Overview
-This C# logging program is used as part of the  Laser Metrology System used to test grating alignment for the REDSoX instrument. It has been edited such that both programs append to existing data instead of overwriting it, timestamp every run, and back up each day's data.
+This C# logging program is a part of the Laser Metrology System used to test grating alignment for the REDSoX instrument. It has been updated to append to existing data instead of overwriting it, timestamp every run, and back up each day's data.
  
 ## Contents
  
@@ -50,7 +50,7 @@ This C# logging program is used as part of the  Laser Metrology System used to t
  
 ### Why `const` became `static readonly`
  
-A `const` is fixed at compile time, so it cannot hold a value that is only known when the program runs, such as today's date. A `static readonly` field is assigned once at startup and cannot change afterward, so it behaves like a constant but can be calculated. That is what allows the run date to appear in the filenames.
+A `const` is fixed at compile time, so it cannot hold a value known only at runtime, such as today's date. A `static readonly` field is assigned once at startup and cannot change afterward, so it behaves like a constant but can be calculated. That is what allows the run date to appear in the filenames.
  
 ```csharp
 // Order matters: static fields initialize top to bottom.
@@ -132,7 +132,7 @@ Backup/
 - Running the program again on the same day **overwrites** that day's backup with the updated file, so each daily folder holds the latest version of the day's data.
 - Each day gets its own folder. Both programs share the same folder, since their filenames differ.
 - A run that crosses midnight is backed up under the date it started, because `DateStamp` is fixed at startup.
-- If the backup fails (for example, the folder's drive is unavailable), a warning is printed and the program does not crash.
+- If the backup fails (for example, the folder's drive is unavailable), a warning is printed, and the program does not crash.
  
 ## Using the data in MATLAB
  
