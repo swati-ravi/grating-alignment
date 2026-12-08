@@ -97,14 +97,14 @@ public class PsdLogger
             if (writePsdHeaders)
             {
                 wPsd.WriteLine("PSD scan log for MATLAB importdata(...,' ',2)");
-                wPsd.WriteLine("Index PSDR_X PSDR_Y PSDR_SUM PSDD_X PSDD_Y PSDD_SUM PSDN_X PSDN_Y PSDN_SUM RunID");
+                wPsd.WriteLine("RunID Index PSDR_X PSDR_Y PSDR_SUM PSDD_X PSDD_Y PSDD_SUM PSDN_X PSDN_Y PSDN_SUM");
                 wPsd.Flush();
             }
 
             if (writeAngHeaders)
             {
                 wAng.WriteLine("Derived angles from PSD stream (arcmin). Baseline = first valid sample.");
-                wAng.WriteLine("Index dYaw_arcmin dPitch_arcmin dRoll_arcmin RunID");
+                wAng.WriteLine("RunID Index dYaw_arcmin dPitch_arcmin dRoll_arcmin");
                 wAng.Flush();
             }
 
@@ -184,13 +184,13 @@ public class PsdLogger
                 // --- Write PSD file (10 columns) ---
                 wPsd.WriteLine(string.Format(CultureInfo.InvariantCulture,
                     "{0} {1:F6} {2:F6} {3:F6} {4:F6} {5:F6} {6:F6} {7:F6} {8:F6} {9:F6} {10}",
-                    idx, rX, rY, rSv, dX, dY, dSv, nX, nY, nSv, RunId));
+                    RunId, idx, rX, rY, rSv, dX, dY, dSv, nX, nY, nSv));
                 wPsd.Flush();
 
                 // --- Write angles file (4 columns) ---
                 wAng.WriteLine(string.Format(CultureInfo.InvariantCulture,
                     "{0} {1:F6} {2:F6} {3:F6} {4}",
-                    idx, dYaw_arcmin, dPitch_arcmin, dRoll_arcmin, RunId));
+                    RunId, idx, dYaw_arcmin, dPitch_arcmin, dRoll_arcmin));
                 wAng.Flush();
 
                 // --- Console status every 10 counts ---

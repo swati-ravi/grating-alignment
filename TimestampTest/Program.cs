@@ -10,7 +10,7 @@ class Program
     // Order matters: RunStart first, then DateStamp and RunId, then everything that uses them.
     private static readonly DateTime RunStart = DateTime.Now;
     private static readonly string DateStamp = RunStart.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
-    private static readonly string RunId = RunStart.ToString("yyyy-MM-dd-HH:mm:ss", CultureInfo.InvariantCulture);
+    private static readonly string RunID = RunStart.ToString("yyyy-MM-dd-HH:mm:ss", CultureInfo.InvariantCulture);
 
     private static readonly string OutFile = $"psd_{DateStamp}.txt";
     private static readonly string PsdFileName = $"psd_scan_{DateStamp}.txt";
@@ -65,16 +65,16 @@ class Program
 
         if (writeHeaders)
         {
-            w.WriteLine("PSD scan log for MATLAB readtable (Col1=Index; Col2-10 match legacy script; Col11=RunID)");
-            w.WriteLine("Index PSDR_X PSDR_Y PSDR_SUM PSDD_X PSDD_Y PSDD_SUM PSDN_X PSDN_Y PSDN_SUM RunID");
+            w.WriteLine("PSD scan log for MATLAB readtable (Col1=RunID; Col2= Index Col3-11 match legacy script;");
+            w.WriteLine("RunID Index PSDR_X PSDR_Y PSDR_SUM PSDD_X PSDD_Y PSDD_SUM PSDN_X PSDN_Y PSDN_SUM");
         }
 
         Console.WriteLine("PsdLogger test");
         Console.WriteLine($"  Output: {Path.GetFullPath(OutPath)}");
-        Console.WriteLine($"  RunId:  {RunId}");
+        Console.WriteLine($"  RunID:  {RunID}");
 
         for (int i = 0; i < 5; i++)
-            w.WriteLine($"{i} 0.1 0.2 0.3 0.1 0.2 0.3 0.1 0.2 0.3 {RunId}");
+            w.WriteLine($"{RunID} {i} 0.1 0.2 0.3 0.1 0.2 0.3 0.1 0.2 0.3");
     }
 
     // Mirrors psdloggerwithcalc.cs: PSD file + Angles file
@@ -92,23 +92,23 @@ class Program
             if (writePsdHeader)
             {
                 wPsd.WriteLine("PSD scan log for MATLAB readtable");
-                wPsd.WriteLine("Index PSDR_X PSDR_Y PSDR_SUM PSDD_X PSDD_Y PSDD_SUM PSDN_X PSDN_Y PSDN_SUM RunID");
+                wPsd.WriteLine("RunID Index PSDR_X PSDR_Y PSDR_SUM PSDD_X PSDD_Y PSDD_SUM PSDN_X PSDN_Y PSDN_SUM");
             }
             if (writeAngHeader)
             {
                 wAng.WriteLine("Derived angles from PSD stream (arcmin). Baseline = first valid sample.");
-                wAng.WriteLine("Index dYaw_arcmin dPitch_arcmin dRoll_arcmin RunID");
+                wAng.WriteLine("RunID Index dYaw_arcmin dPitch_arcmin dRoll_arcmin");
             }
 
             Console.WriteLine("PsdLoggerWithCalc test");
             Console.WriteLine($"  PSD file:    {Path.GetFullPath(PsdPath)}");
             Console.WriteLine($"  Angles file: {Path.GetFullPath(AngPath)}");
-            Console.WriteLine($"  RunId:       {RunId}");
+            Console.WriteLine($"  RunID:       {RunID}");
 
             for (int i = 0; i < 5; i++)
             {
-                wPsd.WriteLine($"{i} 0.1 0.2 0.3 0.1 0.2 0.3 0.1 0.2 0.3 {RunId}");
-                wAng.WriteLine($"{i} 0.0 0.0 0.0 {RunId}");
+                wPsd.WriteLine($"{RunID} {i} 0.1 0.2 0.3 0.1 0.2 0.3 0.1 0.2 0.3");
+                wAng.WriteLine($"{RunID} {i} 0.0 0.0 0.0");
             }
         }   // all four writers/streams are closed here
     }

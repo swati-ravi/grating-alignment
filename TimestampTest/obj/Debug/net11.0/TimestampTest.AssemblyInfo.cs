@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TimestampTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a7a5bed1dc316c2b5f375c4e347a21b0f6b17f6f")]
 [assembly: System.Reflection.AssemblyProductAttribute("TimestampTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TimestampTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

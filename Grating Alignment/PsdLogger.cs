@@ -13,7 +13,7 @@ public class PsdLogger
     private static readonly DateTime RunStart = DateTime.Now;
 
     private static readonly string DateStamp = RunStart.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
-    private static readonly string RunId = RunStart.ToString("yyyy-MM-dd-HH:mm:ss", CultureInfo.InvariantCulture);
+    private static readonly string RunID = RunStart.ToString("yyyy-MM-dd-HH:mm:ss", CultureInfo.InvariantCulture);
     private static readonly string OutFile = $"psd_{DateStamp}.txt";   // set this to your MATLAB filename if desired
     private const bool Append = true;               // false = overwrite, true = append
 
@@ -73,7 +73,7 @@ public class PsdLogger
             if (writeHeaders)
             {
                 w.WriteLine("PSD scan log for MATLAB importdata(...,' ',2)  (Col1=Index; Col2-10 match legacy script)");
-                w.WriteLine("Index PSDR_X PSDR_Y PSDR_SUM PSDD_X PSDD_Y PSDD_SUM PSDN_X PSDN_Y PSDN_SUM RunID");
+                w.WriteLine("RunID Index PSDR_X PSDR_Y PSDR_SUM PSDD_X PSDD_Y PSDD_SUM PSDN_X PSDN_Y PSDN_SUM");
             }
 
             Console.WriteLine("Logging started.");
@@ -127,7 +127,7 @@ public class PsdLogger
                     $"{PSDR_X:F6} {PSDR_Y:F6} {PSDR_Sv:F6} " +
                     $"{PSDD_X:F6} {PSDD_Y:F6} {PSDD_Sv:F6} " +
                     $"{PSDN_X:F6} {PSDN_Y:F6} {PSDN_Sv:F6} " +
-                    $"{runId}"
+                    $"{RunID}"
                 );
 
                 // Flush so MATLAB can read while running (optional but handy)
